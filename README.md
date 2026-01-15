@@ -15,6 +15,6 @@ The pre-trained model weights (`baseline.pt`) are too large for GitHub. You can 
 
 ## How to Run
 Open main.ipynb in Google Colab.
-[![Open In Colab]]()
+[![Open In Colab]](https://colab.research.google.com/github/nawwardaraghmeh/python-code-summarizer/blob/main/main.ipynb)
 Mount Google Drive to access the provided datasets and checkpoints.
 Run the Inference cells at the bottom of the notebook to test the model with your own Python code strings.
