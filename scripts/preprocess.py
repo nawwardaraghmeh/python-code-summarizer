@@ -8,7 +8,7 @@ def clean_text(text):
     text = re.sub(r'\s+', ' ', text)
     return text
 
-def prepare_tiny_data(input_file, output_dir, limit=2000):
+def prepare_tiny_data(input_file, output_dir, limit=50000):
     # ensure output directory exists
     os.makedirs(output_dir, exist_ok=True)
     
